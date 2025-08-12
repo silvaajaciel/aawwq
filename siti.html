@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Incluir com Código — Inclusão e Programação Visual</title>
+  <meta name="description" content="Programação visual e recursos acessíveis para uma educação inclusiva. Tutoriais, ferramentas e materiais adaptados para todos." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header role="banner">
+    <a class="logo" onclick="showSection('home')" tabindex="0">
+      <span class="logo-mark">IC</span>
+      <span>
+        <strong>InclusivaMente</strong>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px">Programação visual &amp; Acessibilidade</div>
+      </span>
+    </a>
+    <nav>
+      <button onclick="showSection('home')">Início</button>
+      <button onclick="showSection('ferramentas')">Ferramentas</button>
+      <button onclick="showSection('tutoriais')">Tutoriais</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="active" aria-label="Página inicial">
+      <section class="hero" aria-labelledby="hero-title" style="display:flex; flex-direction: column; align-items:center; justify-content:center; min-height:450px; text-align:center; padding: 40px 20px;">
+        <div class="hero-card" style="max-width:700px; background: linear-gradient(180deg, #ffffff, #f1f5f9); padding: 32px; border-radius:16px; box-shadow: 0 6px 24px rgba(16,24,40,0.1);">
+          <h1 id="hero-title">Bem-vindo ao Incluir com Código</h1>
+          <p>
+            Este é um espaço criado para promover a inclusão digital por meio da programação visual. Acreditamos que a tecnologia deve ser acessível a todos, independentemente de suas habilidades ou limitações.
+          </p>
+          <p>
+            Aqui, educadores e estudantes encontram ferramentas e tutoriais pensados para facilitar a criação de projetos digitais acessíveis, usando plataformas como Scratch, Blockly e App Inventor.
+          </p>
+          <p>
+            Nosso compromisso é ajudar você a construir experiências que respeitem a diversidade, tornando o aprendizado e a comunicação mais inclusivos e eficazes.
+          </p>
+          <aside class="hero-aside" aria-labelledby="aside-title">
+            <h3 id="aside-title">Projeto em Destaque</h3>
+            <p>Do conceito à prática: o futuro em construção.</p>
+            <button class="playground-btn" onclick="window.open('')">Saiba mais</button>
+          </aside>
+        </div>
+      </section>
+    </section>
+
+    <!-- FERRAMENTAS -->
+    <section id="ferramentas">
+      <h2>Ferramentas Acessíveis</h2>
+      <ul>
+        <li>
+          <span><strong>Leitor de Texto em Voz Alta</strong> — lê textos para auxiliar alunos com dificuldades de leitura ou baixa visão.</span>
+          <button onclick="window.open('https://www.oratlas.com/leitor-de-texto-online','_blank')">Usar</button>
+        </li>
+        <li>
+          <span><strong>Tradutor Texto para Libras</strong> — converte texto para Libras em vídeo.</span>
+          <button onclick="window.open('https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/vlibras','_blank')">Usar</button>
+        </li>
+        <li>
+          <span><strong>Jogo de Matemática Inclusivo</strong> — pronto para jogar no Scratch.</span>
+          <button onclick="window.open('https://scratch.mit.edu/projects/1205042070','_blank')">Jogar</button>
+        </li>
+      </ul>
+      <button class="btn-voltar" onclick="showSection('home')">← Voltar</button>
+    </section>
+
+    <!-- TUTORIAIS -->
+    <section id="tutoriais">
+      <h2>Tutoriais e Passo a Passo</h2>
+      <ul>
+        <li>
+          <span><strong>Como criar um Jogo de Matemática Inclusivo</strong> — no Scratch, com narração e alto contraste.</span>
+          <button onclick="showSection('tutorial-matematica')">Ver Tutorial</button>
+        </li>
+        <li>
+          <span><strong>Como criar um App de Comunicação Aumentativa</strong> — no App Inventor.</span>
+          <button onclick="showSection('tutorial-comunicacao')">Ver Tutorial</button>
+        </li>
+        <li>
+          <span><strong>Como criar um Site com Leitor de Tela</strong> — HTML acessível com ARIA.</span>
+          <button onclick="showSection('tutorial-siteacessivel')">Ver Tutorial</button>
+        </li>
+      </ul>
+      <button class="btn-voltar" onclick="showSection('home')">← Voltar</button>
+    </section>
+
+    <!-- PÁGINAS INDIVIDUAIS -->
+    <section id="tutorial-matematica" class="container">
+      <h2>Jogo de Matemática com Narração</h2>
+      <p class="muted">Tutorial para criar jogo educativo narrado e com alto contraste.</p>
+      <ol>
+        <li>Acesse o <a href="https://scratch.mit.edu" target="_blank">Scratch</a> e crie um novo projeto.</li>
+        <li>Use a extensão "Texto para Fala" para adicionar narração.</li>
+        <li>Crie perguntas com múltipla escolha, botões grandes e cores contrastantes.</li>
+        <li>Inclua sons e feedback visual para acertos e erros.</li>
+        <li>Adicione opção de modo alto contraste.</li>
+      </ol>
+      <button class="btn-voltar" onclick="showSection('tutoriais')">← Voltar</button>
+    </section>
+
+    <section id="tutorial-comunicacao" class="container">
+      <h2>App de Comunicação Aumentativa</h2>
+      <p class="muted">App que transforma ícones em fala.</p>
+      <ol>
+        <li>Acesse o <a href="https://appinventor.mit.edu" target="_blank">MIT App Inventor</a>.</li>
+        <li>Adicione botões com imagens e textos claros.</li>
+        <li>Programe cada botão para tocar um áudio correspondente.</li>
+        <li>Inclua feedback visual ao clicar.</li>
+        <li>Use layout simples e botões grandes.</li>
+      </ol>
+      <button class="btn-voltar" onclick="showSection('tutoriais')">← Voltar</button>
+    </section>
+
+    <section id="tutorial-siteacessivel" class="container">
+      <h2>Site com Leitor de Tela</h2>
+      <p class="muted">Página acessível com ARIA e suporte a teclado.</p>
+      <ol>
+        <li>Use HTML semântico.</li>
+        <li>Adicione atributos ARIA relevantes.</li>
+        <li>Inclua textos alternativos para imagens.</li>
+        <li>Garanta navegação por teclado.</li>
+        <li>Estruture cabeçalhos de forma lógica.</li>
+      </ol>
+      <button class="btn-voltar" onclick="showSection('tutoriais')">← Voltar</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <strong>Incluir com Código</strong>
+        <p class="muted">Programação visual e acessibilidade.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#">Política</a>
+        <a href="#">Privacidade</a>
+      </div>
+      <div style="width:100%;margin-top:12px;color:var(--muted)">©️ <span id="year">2025</span></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
